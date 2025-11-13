@@ -9,7 +9,6 @@ import os
 # Load environment variables
 load_dotenv()
 api_key = os.getenv("OPENAI_API_KEY")
-print(api_key)
 
 # Step 1: Load your text file
 loader = TextLoader("businesses.txt")
